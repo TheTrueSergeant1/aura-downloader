@@ -20,7 +20,7 @@ Aura combines a multi-threaded Python extraction backend inside a native desktop
 <img width="1158" height="327" alt="AuraVidDownload" src="https://github.com/user-attachments/assets/e2557156-982b-4d12-9f9a-6dca821e7c57" />
 
 ## Scrape any webpage for all images and use smart select to choose which to download
-<img width="1197" height="1138" alt="AuraWebScrape" src="https://github.com/user-attachments/assets/cb2a2f78-f692-43a6-8913-991fa839e0e0" />
+<img width="1193" height="1136" alt="AuraWebScrape" src="https://github.com/user-attachments/assets/bd5461d4-ef69-497a-8529-68b173f906ca" />
 
 ## Check your downloads in history
 <img width="932" height="222" alt="AuraHistory" src="https://github.com/user-attachments/assets/24ed8913-d3db-4c56-9ef6-087a0dfdab03" />
