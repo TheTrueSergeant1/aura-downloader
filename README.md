@@ -12,7 +12,18 @@ Aura combines a multi-threaded Python extraction backend inside a native desktop
 
 ---
 <img width="1163" height="604" alt="AuraMainScreen" src="https://github.com/user-attachments/assets/e35c7df6-e1b5-43da-bc03-86b636029e0d" />
----
+
+<img width="1183" height="684" alt="AuraVidScrape" src="https://github.com/user-attachments/assets/5038e861-da5d-498e-b7b7-40a054dfd7bb" />
+
+<img width="1197" height="1138" alt="AuraWebScrape" src="https://github.com/user-attachments/assets/cb2a2f78-f692-43a6-8913-991fa839e0e0" />
+
+<img width="1158" height="327" alt="AuraVidDownload" src="https://github.com/user-attachments/assets/e2557156-982b-4d12-9f9a-6dca821e7c57" />
+
+<img width="932" height="222" alt="AuraHistory" src="https://github.com/user-attachments/assets/24ed8913-d3db-4c56-9ef6-087a0dfdab03" />
+
+<img width="1200" height="1004" alt="AuraSettings" src="https://github.com/user-attachments/assets/f52f010c-c638-4a30-859e-75a7019da851" />
+
+
 
 ## Comprehensive Feature Breakdown
 
