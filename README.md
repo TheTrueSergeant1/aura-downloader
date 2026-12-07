@@ -11,6 +11,8 @@ Aura Studio was built to solve a very specific problem: managing offline media f
 Aura combines a multi-threaded Python extraction backend inside a native desktop shell with real-time WebSocket telemetry, dynamic stream probing, a full gallery image scraper, and persistent user configuration.
 
 ---
+<img width="1163" height="604" alt="AuraMainScreen" src="https://github.com/user-attachments/assets/e35c7df6-e1b5-43da-bc03-86b636029e0d" />
+---
 
 ## Comprehensive Feature Breakdown
 
